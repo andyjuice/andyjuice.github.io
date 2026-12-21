@@ -14,6 +14,9 @@
   --color-focus: #4d6b82;
   --font-display: 'Sora', system-ui, sans-serif;
   --font-nav: 'Figtree', system-ui, sans-serif;
+  --cloud-tile-w: 480px;
+  --cloud-tile-h: 360px;
+  --cloud-drift-duration: 200s;
 }
 
 *,
@@ -32,13 +35,46 @@ body,
 body {
   min-height: 100vh;
   background-color: var(--sky-flat);
-  background-image: url('/assets/clouds-tile.svg');
-  background-size: 480px 360px;
-  background-repeat: repeat;
-  background-attachment: fixed;
   color: var(--color-nav);
   font-family: var(--font-nav);
   line-height: 1.5;
+}
+
+/**
+ * Cloud wallpaper on a fixed layer so the sky color stays static while clouds drift.
+ * One full tile offset loops seamlessly with background-repeat.
+ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url('/assets/clouds-tile.svg');
+  background-size: var(--cloud-tile-w) var(--cloud-tile-h);
+  background-repeat: repeat;
+  animation: cloud-drift var(--cloud-drift-duration) linear infinite;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+@keyframes cloud-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: var(--cloud-tile-w) var(--cloud-tile-h);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
 }
 
 .visually-hidden {
