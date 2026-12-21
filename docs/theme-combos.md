@@ -22,4 +22,6 @@ Flat sky background: **`#7ECFFF`** (bright sky blue) + optional white cloud tile
 - `#6EC1FF` — slightly deeper, good behind white clouds
 - `#A8DCFF` — softer, more pastel nursery
 
-Pick a row number and we can wire it into `src/styles/global.scss` + Google Fonts in `index.html`.
+**Active on branch:** combo **1 — Sora Pop** (`:root` tokens in `src/styles/global.scss`).
+
+To try another row, say the name/number and we swap `--color-*` and Google Fonts in `index.html`.

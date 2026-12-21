@@ -1,21 +1,18 @@
 /*
- * global.scss — Portfolio visual system (Andy sky wallpaper + Cooper Black nav).
- * Consumed once from main.tsx; replaces legacy Bootstrap + build/styles.css pipeline.
+ * global.scss — Portfolio visual system (flat sky + theme tokens).
+ * Active theme: Sora Pop — swap :root custom properties to try other combos (see docs/theme-combos.md).
  */
-/** Flat bright sky (Andy’s room wallpaper — no vertical gradient). */
-$sky-flat: #7ecfff;
-$brand-blue: #1443d0;
-$brand-light: #8cabfa;
-$text-dark: #1a2f4a;
-
-@font-face {
-  font-family: cooperBlackLocal;
-  src: url('/fonts/cooper_black_regular.ttf');
-}
-
-@font-face {
-  font-family: arialBlackLocal;
-  src: url('/fonts/arial_black.ttf');
+:root {
+  --sky-flat: #7ecfff;
+  --color-title: #1e3a8a;
+  --color-title-hover: #6366f1;
+  --color-nav: #0f172a;
+  --color-nav-hover: #6366f1;
+  --color-strike: #1e3a8a;
+  --color-accent: #f472b6;
+  --color-focus: #6366f1;
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-nav: 'Figtree', system-ui, sans-serif;
 }
 
 *,
@@ -33,12 +30,12 @@ body,
 
 body {
   min-height: 100vh;
-  background-color: $sky-flat;
+  background-color: var(--sky-flat);
   background-image: url('/assets/clouds-tile.svg');
   background-size: 480px 360px;
   background-repeat: repeat;
   background-attachment: fixed;
-  color: $text-dark;
+  color: var(--color-nav);
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
 }
@@ -62,33 +59,35 @@ body {
   z-index: 100;
   padding: 0.5rem 1rem;
   background: #fff;
-  color: $brand-blue;
+  color: var(--color-title);
   font-weight: 700;
   border-radius: 4px;
   text-decoration: none;
 
   &:focus {
     top: 1rem;
-    outline: 3px solid $brand-blue;
+    outline: 3px solid var(--color-focus);
     outline-offset: 2px;
   }
 }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid $brand-blue;
+  outline: 3px solid var(--color-focus);
   outline-offset: 2px;
 }
 
 .display-1 {
-  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-family: var(--font-display);
   font-size: clamp(2.5rem, 8vw, 5rem);
-  color: $brand-blue;
+  font-weight: 800;
+  color: var(--color-title);
   line-height: 1.1;
 }
 
 .nav-label {
-  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-family: var(--font-nav);
+  font-weight: 700;
   font-size: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 0.02em;
@@ -118,7 +117,7 @@ button:focus-visible {
 
   &:hover .display-1,
   &:focus-visible .display-1 {
-    color: $brand-light;
+    color: var(--color-title-hover);
   }
 }
 
@@ -145,7 +144,7 @@ button:focus-visible {
 
   &:hover .nav-label,
   &:focus-visible .nav-label {
-    color: $brand-light;
+    color: var(--color-nav-hover);
   }
 }
 
@@ -205,12 +204,13 @@ button:focus-visible {
   right: 1rem;
   z-index: 10;
   padding: 0.4rem 0.9rem;
-  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-family: var(--font-nav);
+  font-weight: 700;
   font-size: 0.85rem;
-  border: 2px solid $brand-blue;
+  border: 2px solid var(--color-title);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.85);
-  color: $brand-blue;
+  color: var(--color-title);
   cursor: pointer;
 }
 
@@ -232,9 +232,10 @@ button:focus-visible {
 
 .strikethrough-image {
   display: inline-block;
-  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-family: var(--font-display);
+  font-weight: 700;
   font-size: clamp(1.5rem, 4vw, 2.5rem);
-  color: $brand-blue;
+  color: var(--color-title);
 }
 
 .strikethrough::before,
@@ -263,7 +264,7 @@ button:focus-visible {
 .strikethrough-image::after,
 .project__toggle::after {
   right: 2.5px;
-  background: $brand-blue;
+  background: var(--color-strike);
   transition: width 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -272,7 +273,7 @@ button:focus-visible {
 .strikethrough-image:hover::before,
 .project__toggle:hover::before,
 .strikethrough-image.is-active::before {
-  background: $brand-blue;
+  background: var(--color-strike);
   width: 105%;
   transition: width 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
@@ -313,8 +314,9 @@ button:focus-visible {
 }
 
 .subpage-title {
-  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
-  color: $brand-blue;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-title);
   font-size: clamp(1.75rem, 5vw, 2.75rem);
 
   /* Programmatic focus for route changes — avoid a persistent box around the title. */
@@ -323,13 +325,13 @@ button:focus-visible {
   }
 
   &:focus-visible {
-    outline: 3px solid $brand-light;
+    outline: 3px solid var(--color-title-hover);
     outline-offset: 4px;
   }
 }
 
 .about-me-title {
-  color: $brand-blue;
+  color: var(--color-title);
 }
 
 .page-shell__actions {
@@ -342,18 +344,19 @@ button:focus-visible {
 .button {
   display: inline-block;
   padding: 0.55rem 1.25rem;
-  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-family: var(--font-nav);
+  font-weight: 700;
   font-size: 0.95rem;
   text-decoration: none;
   border-radius: 6px;
-  border: 2px solid $brand-blue;
+  border: 2px solid var(--color-title);
   background: rgba(255, 255, 255, 0.9);
-  color: $brand-blue;
+  color: var(--color-title);
   cursor: pointer;
 
   &--secondary {
-    border-color: $text-dark;
-    color: $text-dark;
+    border-color: var(--color-nav);
+    color: var(--color-nav);
   }
 }
 
@@ -387,7 +390,7 @@ button:focus-visible {
 }
 
 .images-tabs__tab {
-  color: $brand-blue;
+  color: var(--color-title);
 }
 
 .video-grid {
@@ -433,9 +436,10 @@ button:focus-visible {
 
 .project__title {
   margin: 0;
-  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-family: var(--font-display);
+  font-weight: 700;
   font-size: 1.5rem;
-  color: $brand-blue;
+  color: var(--color-title);
 }
 
 .project__body {
