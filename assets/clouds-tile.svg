@@ -1,0 +1,30 @@
+<!--
+  Repeating cloud tile for the site sky background.
+  Evokes Andy's room wallpaper from Toy Story: white puffy clouds on blue sky.
+  Used as a CSS background pattern over a vertical sky gradient (see styles.scss).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+  <g fill="#ffffff" opacity="0.93">
+    <ellipse cx="88" cy="108" rx="52" ry="34" />
+    <ellipse cx="128" cy="98" rx="46" ry="30" />
+    <ellipse cx="162" cy="106" rx="40" ry="28" />
+    <ellipse cx="120" cy="118" rx="68" ry="24" />
+  </g>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="340" cy="72" rx="44" ry="30" />
+    <ellipse cx="378" cy="66" rx="50" ry="32" />
+    <ellipse cx="318" cy="78" rx="36" ry="24" />
+    <ellipse cx="356" cy="84" rx="62" ry="22" />
+  </g>
+  <g fill="#ffffff" opacity="0.88">
+    <ellipse cx="200" cy="248" rx="58" ry="36" />
+    <ellipse cx="248" cy="238" rx="48" ry="32" />
+    <ellipse cx="292" cy="246" rx="42" ry="28" />
+    <ellipse cx="248" cy="258" rx="76" ry="26" />
+  </g>
+  <g fill="#ffffff" opacity="0.86">
+    <ellipse cx="420" cy="280" rx="40" ry="26" />
+    <ellipse cx="452" cy="272" rx="34" ry="22" />
+    <ellipse cx="436" cy="286" rx="54" ry="20" />
+  </g>
+</svg>

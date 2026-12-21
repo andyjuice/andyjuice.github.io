@@ -1,3 +1,8 @@
+/**
+ * build/index.js — Client-side navigation and playful interactions for andyjuice.github.io.
+ * Depends on jQuery and Animate.css classes loaded from index.html.
+ * Failure mode: any syntax error here prevents the entire file from executing.
+ */
 // ANIMATE OUT Main Tabs onClick
 const animateFadeOut = (id) =>
     new Promise((resolve, reject) => {
@@ -57,6 +62,6 @@ const clickTitle = () => {
     shakeJuiceBox();
     play('juicebox-slurp');
 }
-const downloadCV = () = > {
-    window.location.href = '../cv/andyJuResume_PM2025.pdf'
-}
+const downloadCV = () => {
+    window.location.href = 'cv/andyJuResume_PM2025.pdf';
+};

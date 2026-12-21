@@ -1,8 +1,20 @@
+@charset "UTF-8";
+/*
+ * styles.scss — Global layout and Andy Juice portfolio chrome.
+ * Sky + cloud wallpaper lives on html/body; section-specific rules below.
+ * Compiled to build/styles.css (paths relative to build/).
+ */
 html,
 body {
   margin: 0;
-  height: 100vh;
+  min-height: 100vh;
+  height: 100%;
   width: 100vw;
+  background-color: #78bde8;
+  background-image: url("../assets/clouds-tile.svg"), linear-gradient(180deg, #4f9fd6 0%, #78bde8 42%, #a5d4f2 100%);
+  background-size: 480px 360px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  background-attachment: fixed;
 }
 
 @font-face {
@@ -22,7 +34,7 @@ h1 {
 
 h4 {
   font-family: "Arial Black", arialBlackLocal, Arial, sans-serif;
-  color: #1b1b1b;
+  color: #1a2f4a;
   transition: color 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -71,7 +83,6 @@ a {
     left: 25vw;
     z-index: 0;
   }
-
   .container.main {
     left: 20vw;
   }
