@@ -15,7 +15,7 @@ export type ThemeCombo = {
   accentColor: string;
 };
 
-export const SKY_FLAT = '#aec6d4';
+export const SKY_FLAT = '#9edaf7';
 
 export const THEME_COMBOS: ThemeCombo[] = [
   {

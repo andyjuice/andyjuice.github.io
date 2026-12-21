@@ -1,6 +1,6 @@
 # Theme combos (post–Cooper Black)
 
-Flat sky background: **`#AEC6D4`** (neutral light blue-gray) + optional white cloud tile. No vertical gradient.
+Flat sky background: **`#9EDAF7`** (faint sky blue — not gray) + white cloud tile. No vertical gradient.
 
 | # | Name | Display (title) | Nav / labels | Title color | Nav ink | Hover | Accent |
 |---|------|-----------------|--------------|-------------|---------|-------|--------|
