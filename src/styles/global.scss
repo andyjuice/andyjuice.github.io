@@ -4,14 +4,14 @@
  */
 :root {
   --sky-flat: #7ecfff;
-  /* Muted blue-grays — softer on bright sky than saturated indigo */
+  /* Muted title blues + true ink nav on bright sky */
   --color-title: #4d6b82;
   --color-title-hover: #6e8fa8;
-  --color-nav: #455a6b;
-  --color-nav-hover: #5e7f98;
+  --color-nav: #0f172a;
+  --color-nav-hover: #4d6b82;
   --color-strike: #4d6b82;
   --color-accent: #8fb4cb;
-  --color-focus: #5e7f98;
+  --color-focus: #4d6b82;
   --font-display: 'Sora', system-ui, sans-serif;
   --font-nav: 'Figtree', system-ui, sans-serif;
 }

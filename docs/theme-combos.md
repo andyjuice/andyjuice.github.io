@@ -4,7 +4,7 @@ Flat sky background: **`#7ECFFF`** (bright sky blue) + optional white cloud tile
 
 | # | Name | Display (title) | Nav / labels | Title color | Nav ink | Hover | Accent |
 |---|------|-----------------|--------------|-------------|---------|-------|--------|
-| 1 | **Sora Pop** | [Sora](https://fonts.google.com/specimen/Sora) 700–800 | [Figtree](https://fonts.google.com/specimen/Figtree) 600–700 | `#4D6B82` | `#455A6B` | `#5E7F98` | `#8FB4CB` |
+| 1 | **Sora Pop** | [Sora](https://fonts.google.com/specimen/Sora) 700–800 | [Figtree](https://fonts.google.com/specimen/Figtree) 600–700 | `#4D6B82` | `#0F172A` (ink) | `#4D6B82` | `#8FB4CB` |
 | 2 | **Fredoka Shelf** | [Fredoka](https://fonts.google.com/specimen/Fredoka) 600–700 | [DM Sans](https://fonts.google.com/specimen/DM+Sans) 600–700 | `#BE123C` | `#1E293B` | `#BE123C` | `#FBBF24` |
 | 3 | **Outfit Arcade** | [Outfit](https://fonts.google.com/specimen/Outfit) 700–800 | [Work Sans](https://fonts.google.com/specimen/Work+Sans) 600–700 | `#7C3AED` | `#111827` | `#7C3AED` | `#22D3EE` |
 | 4 | **Lexend Minimal** | [Lexend](https://fonts.google.com/specimen/Lexend) 700–800 | [Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3) 600–700 | `#0369A1` | `#0C4A6E` | `#0284C7` | `#F97316` |
