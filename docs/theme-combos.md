@@ -1,6 +1,6 @@
 # Theme combos (post–Cooper Black)
 
-Flat sky background: **`#7ECFFF`** (bright sky blue) + optional white cloud tile. No vertical gradient.
+Flat sky background: **`#AEC6D4`** (neutral light blue-gray) + optional white cloud tile. No vertical gradient.
 
 | # | Name | Display (title) | Nav / labels | Title color | Nav ink | Hover | Accent |
 |---|------|-----------------|--------------|-------------|---------|-------|--------|
@@ -16,11 +16,11 @@ Flat sky background: **`#7ECFFF`** (bright sky blue) + optional white cloud tile
 - **Still toy-room nostalgic without Cooper:** Baloo Cloud.
 - **Bold / poster energy:** Outfit Arcade or Fredoka Shelf.
 
-## Alternate flat skies (if `#7ECFFF` feels too electric)
+## Alternate flat skies
 
-- `#87CEEB` — classic CSS “skyblue”, calmer
-- `#6EC1FF` — slightly deeper, good behind white clouds
-- `#A8DCFF` — softer, more pastel nursery
+- `#7ECFFF` — brighter cyan-leaning sky (previous default)
+- `#87CEEB` — classic CSS “skyblue”
+- `#B8D0DC` — lighter neutral powder
 
 **Active on branch:** combo **1 — Sora Pop** (`:root` tokens in `src/styles/global.scss`).
 
