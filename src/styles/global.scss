@@ -1,0 +1,485 @@
+/*
+ * global.scss — Portfolio visual system (Andy sky wallpaper + Cooper Black nav).
+ * Consumed once from main.tsx; replaces legacy Bootstrap + build/styles.css pipeline.
+ */
+$sky-top: #4f9fd6;
+$sky-mid: #78bde8;
+$sky-bottom: #a5d4f2;
+$brand-blue: #1443d0;
+$brand-light: #8cabfa;
+$text-dark: #1a2f4a;
+
+@font-face {
+  font-family: cooperBlackLocal;
+  src: url('/fonts/cooper_black_regular.ttf');
+}
+
+@font-face {
+  font-family: arialBlackLocal;
+  src: url('/fonts/arial_black.ttf');
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background-color: $sky-mid;
+  background-image: url('/assets/clouds-tile.svg'),
+    linear-gradient(180deg, $sky-top 0%, $sky-mid 42%, $sky-bottom 100%);
+  background-size: 480px 360px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  background-attachment: fixed;
+  color: $text-dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: $brand-blue;
+  font-weight: 700;
+  border-radius: 4px;
+  text-decoration: none;
+
+  &:focus {
+    top: 1rem;
+    outline: 3px solid $brand-blue;
+    outline-offset: 2px;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid $brand-blue;
+  outline-offset: 2px;
+}
+
+.display-1 {
+  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  color: $brand-blue;
+  line-height: 1.1;
+}
+
+.nav-label {
+  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* —— Home —— */
+.home {
+  position: relative;
+  min-height: 100vh;
+  padding: 0 5vw;
+}
+
+.home__intro {
+  position: absolute;
+  top: 38vh;
+  left: 15vw;
+  max-width: 50vw;
+}
+
+.home__title {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+
+  &:hover .display-1,
+  &:focus-visible .display-1 {
+    color: $brand-light;
+  }
+}
+
+.home__nav {
+  position: absolute;
+  top: calc(38vh + 5rem);
+  left: 15vw;
+}
+
+.home__nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li {
+    margin-top: 0.35rem;
+  }
+}
+
+.nav-link {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+
+  &:hover .nav-label,
+  &:focus-visible .nav-label {
+    color: $brand-light;
+  }
+}
+
+.juicebox {
+  position: absolute;
+  top: 20vh;
+  left: 55vw;
+  transform: rotate(10deg);
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: opacity 0.5s ease, left 0.5s ease;
+
+  img {
+    max-width: min(40vw, 320px);
+    height: auto;
+    display: block;
+  }
+
+  @media (max-width: 1080px) {
+    opacity: 0.15;
+    left: 25vw;
+  }
+
+  @media (max-width: 576px) {
+    left: 0;
+  }
+
+  @media (min-width: 1290px) {
+    z-index: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .juicebox--wiggle {
+    animation: juice-wiggle 0.75s ease;
+  }
+}
+
+@keyframes juice-wiggle {
+  0%,
+  100% {
+    transform: rotate(10deg) scale(1);
+  }
+  25% {
+    transform: rotate(6deg) scale(1.05);
+  }
+  75% {
+    transform: rotate(14deg) scale(1.05);
+  }
+}
+
+.back-home-fab {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10;
+  padding: 0.4rem 0.9rem;
+  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-size: 0.85rem;
+  border: 2px solid $brand-blue;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  color: $brand-blue;
+  cursor: pointer;
+}
+
+/* —— Strikethrough hover (nav + tabs + projects) —— */
+.strikethrough,
+.strikethrough-cs-project,
+.strikethrough-image,
+.project__toggle {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  color: inherit;
+  background: none;
+  border: none;
+  font: inherit;
+  text-align: inherit;
+  padding: 0;
+}
+
+.strikethrough-image {
+  display: inline-block;
+  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: $brand-blue;
+}
+
+.strikethrough::before,
+.strikethrough::after,
+.strikethrough-cs-project::before,
+.strikethrough-cs-project::after,
+.strikethrough-image::before,
+.strikethrough-image::after,
+.project__toggle::before,
+.project__toggle::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 5px;
+}
+
+.strikethrough::before,
+.strikethrough-cs-project::before,
+.strikethrough-image::before,
+.project__toggle::before {
+  left: -2.5px;
+}
+
+.strikethrough::after,
+.strikethrough-cs-project::after,
+.strikethrough-image::after,
+.project__toggle::after {
+  right: 2.5px;
+  background: $brand-blue;
+  transition: width 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.strikethrough:hover::before,
+.strikethrough-cs-project:hover::before,
+.strikethrough-image:hover::before,
+.project__toggle:hover::before,
+.strikethrough-image.is-active::before {
+  background: $brand-blue;
+  width: 105%;
+  transition: width 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.strikethrough:hover::after,
+.strikethrough-cs-project:hover::after,
+.strikethrough-image:hover::after,
+.project__toggle:hover::after,
+.strikethrough-image.is-active::after {
+  background: transparent;
+  width: 105%;
+  transition: 0s;
+}
+
+.strikethrough::before,
+.strikethrough::after {
+  top: 35%;
+}
+
+.strikethrough-cs-project::before,
+.strikethrough-cs-project::after,
+.project__toggle::before,
+.project__toggle::after {
+  top: 75%;
+}
+
+.strikethrough-image::before,
+.strikethrough-image::after {
+  top: 90%;
+}
+
+/* —— Inner pages —— */
+.page-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10vh 5vw 15vh;
+  outline: none;
+}
+
+.subpage-title {
+  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  color: $brand-blue;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+
+  /* Programmatic focus for route changes — avoid a persistent box around the title. */
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $brand-light;
+    outline-offset: 4px;
+  }
+}
+
+.about-me-title {
+  color: $brand-blue;
+}
+
+.page-shell__actions {
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.55rem 1.25rem;
+  font-family: 'Arial Black', arialBlackLocal, Arial, sans-serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 2px solid $brand-blue;
+  background: rgba(255, 255, 255, 0.9);
+  color: $brand-blue;
+  cursor: pointer;
+
+  &--secondary {
+    border-color: $text-dark;
+    color: $text-dark;
+  }
+}
+
+.about-grid {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr minmax(200px, 320px);
+    align-items: start;
+  }
+}
+
+.about-grid__text p + p {
+  margin-top: 1.25rem;
+}
+
+.about-grid__media img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.images-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 7vw;
+  margin: 2rem 0;
+}
+
+.images-tabs__tab {
+  color: $brand-blue;
+}
+
+.video-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+
+  @media (min-width: 900px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.video-grid__cell iframe {
+  width: 100%;
+  min-height: 195px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.images-other {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.images-other__banner {
+  color: #1a7a1a;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.code-github {
+  text-align: center;
+  margin-top: -0.5rem;
+}
+
+.project-list {
+  margin-top: 2rem;
+}
+
+.project + .project {
+  margin-top: 1.5rem;
+}
+
+.project__title {
+  margin: 0;
+  font-family: 'Cooper Black', cooperBlackLocal, 'Arial Black', serif;
+  font-size: 1.5rem;
+  color: $brand-blue;
+}
+
+.project__body {
+  margin: 1rem 0 0 0.5rem;
+}
+
+.cv-grid {
+  list-style: none;
+  margin: 3rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2rem;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+  }
+}
+
+.cv-grid__link {
+  display: inline-block;
+  text-decoration: none;
+  font-size: clamp(4rem, 12vw, 8rem);
+  line-height: 1;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.75;
+  }
+}
+
+@media (max-width: 1080px) {
+  .home__intro,
+  .home__nav {
+    left: 10vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .home__intro,
+  .home__nav {
+    left: 5vw;
+    max-width: 90vw;
+  }
+}
