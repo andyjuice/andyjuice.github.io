@@ -137,6 +137,35 @@ button:focus-visible {
   }
 }
 
+.home__theme-picker {
+  position: absolute;
+  left: 15vw;
+  bottom: 2rem;
+  margin: 0;
+  font-size: 0.9rem;
+  font-family: var(--font-nav);
+  font-weight: 600;
+
+  a {
+    color: var(--color-nav);
+    opacity: 0.85;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--color-nav-hover);
+      opacity: 1;
+    }
+  }
+
+  @media (max-width: 1080px) {
+    left: 10vw;
+  }
+
+  @media (max-width: 576px) {
+    left: 5vw;
+  }
+}
+
 .nav-link {
   text-decoration: none;
   color: inherit;

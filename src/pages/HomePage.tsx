@@ -2,6 +2,7 @@
  * Home screen: title, primary navigation, juice box easter egg (see JuiceBox).
  */
 import { useCallback, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import { StrikethroughNavLink } from '../components/StrikethroughNavLink';
 
 export function HomePage() {
@@ -46,6 +47,9 @@ export function HomePage() {
           </li>
         </ul>
       </nav>
+      <p className="home__theme-picker">
+        <Link to="/themes">Compare font &amp; color combos</Link>
+      </p>
     </main>
   );
 }
