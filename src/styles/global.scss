@@ -2,9 +2,8 @@
  * global.scss — Portfolio visual system (Andy sky wallpaper + Cooper Black nav).
  * Consumed once from main.tsx; replaces legacy Bootstrap + build/styles.css pipeline.
  */
-$sky-top: #4f9fd6;
-$sky-mid: #78bde8;
-$sky-bottom: #a5d4f2;
+/** Flat bright sky (Andy’s room wallpaper — no vertical gradient). */
+$sky-flat: #7ecfff;
 $brand-blue: #1443d0;
 $brand-light: #8cabfa;
 $text-dark: #1a2f4a;
@@ -34,11 +33,10 @@ body,
 
 body {
   min-height: 100vh;
-  background-color: $sky-mid;
-  background-image: url('/assets/clouds-tile.svg'),
-    linear-gradient(180deg, $sky-top 0%, $sky-mid 42%, $sky-bottom 100%);
-  background-size: 480px 360px, 100% 100%;
-  background-repeat: repeat, no-repeat;
+  background-color: $sky-flat;
+  background-image: url('/assets/clouds-tile.svg');
+  background-size: 480px 360px;
+  background-repeat: repeat;
   background-attachment: fixed;
   color: $text-dark;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
