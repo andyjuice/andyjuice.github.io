@@ -10,6 +10,7 @@ const TITLES: Record<string, string> = {
   '/images': 'Images — Andy Juice',
   '/code': 'Code — Andy Juice',
   '/cv': 'CV — Andy Juice',
+  '/themes': 'Theme preview — Andy Juice',
 };
 
 export function useDocumentTitle(): void {

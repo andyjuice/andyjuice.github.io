@@ -10,12 +10,14 @@ import { CodePage } from './pages/CodePage';
 import { CvPage } from './pages/CvPage';
 import { HomePage } from './pages/HomePage';
 import { ImagesPage } from './pages/ImagesPage';
+import { ThemePreviewPage } from './pages/ThemePreviewPage';
 
 export default function App() {
   useDocumentTitle();
 
   return (
     <Routes>
+      <Route path="/themes" element={<ThemePreviewPage />} />
       <Route element={<SiteLayout />}>
         <Route index element={<HomePage />} />
         <Route path="about" element={<AboutPage />} />

@@ -1,0 +1,156 @@
+.theme-preview-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 5vw 4rem;
+}
+
+.theme-preview-page__header {
+  margin-bottom: 2rem;
+
+  h1 {
+    font-family: var(--font-display, system-ui, sans-serif);
+    color: var(--color-title, #1e3a8a);
+    margin: 0 0 0.5rem;
+  }
+
+  p {
+    margin: 0 0 1rem;
+    max-width: 42rem;
+  }
+
+  code {
+    font-size: 0.95em;
+  }
+}
+
+.theme-preview-page__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.theme-mock {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(15, 23, 42, 0.12);
+  background: #fff;
+}
+
+.theme-mock__meta {
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.theme-mock__name {
+  margin: 0;
+  font-size: 1.35rem;
+  font-family: system-ui, sans-serif;
+}
+
+.theme-mock__tagline {
+  margin: 0.35rem 0 0.75rem;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.theme-mock__swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
+.theme-mock__swatches li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.theme-mock__swatch {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.theme-mock__stage {
+  position: relative;
+  min-height: 280px;
+  background-color: var(--mock-sky);
+  background-image: url('/assets/clouds-tile.svg');
+  background-size: 480px 360px;
+  background-repeat: repeat;
+}
+
+.theme-mock__home {
+  position: absolute;
+  top: 28%;
+  left: 12%;
+}
+
+.theme-mock__display {
+  margin: 0;
+  font-family: var(--mock-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--mock-title);
+  line-height: 1.05;
+}
+
+.theme-mock__menu {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.theme-mock__nav-item {
+  position: relative;
+  display: inline-block;
+  font-family: var(--mock-nav-font);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mock-nav);
+  cursor: default;
+  padding: 0.15rem 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: -2px;
+    top: 38%;
+    height: 4px;
+    width: 0;
+    background: var(--mock-strike);
+    transition: width 0.35s ease;
+  }
+
+  &:hover {
+    color: var(--mock-hover);
+
+    &::before {
+      width: 105%;
+    }
+  }
+}
+
+.theme-mock__menu li + li {
+  margin-top: 0.25rem;
+}
+
+.theme-mock__juice {
+  position: absolute;
+  top: 18%;
+  right: 15%;
+  width: 72px;
+  height: 96px;
+  border-radius: 8px;
+  transform: rotate(10deg);
+  background: var(--mock-accent);
+  opacity: 0.45;
+}
