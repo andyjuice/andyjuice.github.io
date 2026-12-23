@@ -32,9 +32,11 @@ body,
 body {
   min-height: 100vh;
   background-color: var(--sky-flat);
-  background-image: url('/assets/clouds-tile.svg');
-  background-size: 480px 360px;
-  background-repeat: repeat;
+  background-image: linear-gradient(rgba(158, 218, 247, 0.12), rgba(158, 218, 247, 0.12)),
+    url('/assets/sky-clouds-photo.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
   background-attachment: fixed;
   color: var(--color-nav);
   font-family: var(--font-nav);
