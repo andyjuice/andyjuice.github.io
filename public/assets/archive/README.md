@@ -1,3 +1,4 @@
 # Archived site assets
 
-- **`juicebox-legacy.png`** — Original home-page juice box (replaced 2026-12-23 with new “ANDY Juice” carton art).
+- **`juicebox-legacy.png`** — Original home-page juice box (replaced 2026-12-23).
+- Live **`juicebox.png`** is rebuilt from the uploaded art as **RGBA** (transparent outside the carton). An intermediate ffmpeg JPG→RGB step had incorrectly flattened the matte to white; that step is not used anymore.
