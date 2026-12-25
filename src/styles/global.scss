@@ -4,14 +4,14 @@
  */
 :root {
   --sky-flat: #9edaf7;
-  /* Muted title blues + true ink nav on bright sky */
-  --color-title: #4d6b82;
-  --color-title-hover: #6e8fa8;
+  /* Slightly deeper blues for contrast on photo sky; nav stays ink */
+  --color-title: #2f4f63;
+  --color-title-hover: #4a6578;
   --color-nav: #0f172a;
-  --color-nav-hover: #4d6b82;
-  --color-strike: #4d6b82;
+  --color-nav-hover: #2f4f63;
+  --color-strike: #2f4f63;
   --color-accent: #8fb4cb;
-  --color-focus: #4d6b82;
+  --color-focus: #2f4f63;
   --font-display: 'Sora', system-ui, sans-serif;
   --font-nav: 'Figtree', system-ui, sans-serif;
 }

@@ -24,10 +24,10 @@ export const THEME_COMBOS: ThemeCombo[] = [
     tagline: 'Sora + Figtree — muted steel blues (site default).',
     displayFont: "'Sora', system-ui, sans-serif",
     navFont: "'Figtree', system-ui, sans-serif",
-    titleColor: '#4D6B82',
+    titleColor: '#2F4F63',
     navColor: '#0F172A',
-    hoverColor: '#4D6B82',
-    strikeColor: '#4D6B82',
+    hoverColor: '#2F4F63',
+    strikeColor: '#2F4F63',
     accentColor: '#8FB4CB',
   },
   {
