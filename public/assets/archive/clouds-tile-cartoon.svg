@@ -1,0 +1,36 @@
+<!--
+  Repeating cloud tile — clouds are inset so nothing crosses the viewBox edge
+  (avoids hard vertical/horizontal cuts when background-repeat tiles the SVG).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+  <g fill="#ffffff" opacity="0.93">
+    <ellipse cx="96" cy="104" rx="44" ry="30" />
+    <ellipse cx="132" cy="96" rx="38" ry="26" />
+    <ellipse cx="118" cy="112" rx="56" ry="20" />
+  </g>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="296" cy="68" rx="36" ry="24" />
+    <ellipse cx="328" cy="62" rx="40" ry="26" />
+    <ellipse cx="312" cy="76" rx="52" ry="18" />
+  </g>
+  <g fill="#ffffff" opacity="0.88">
+    <ellipse cx="184" cy="244" rx="48" ry="30" />
+    <ellipse cx="228" cy="236" rx="40" ry="26" />
+    <ellipse cx="208" cy="252" rx="60" ry="22" />
+  </g>
+  <g fill="#ffffff" opacity="0.86">
+    <ellipse cx="352" cy="272" rx="34" ry="22" />
+    <ellipse cx="382" cy="266" rx="28" ry="18" />
+    <ellipse cx="368" cy="276" rx="44" ry="16" />
+  </g>
+  <g fill="#ffffff" opacity="0.84">
+    <ellipse cx="64" cy="272" rx="30" ry="20" />
+    <ellipse cx="88" cy="268" rx="26" ry="16" />
+    <ellipse cx="76" cy="278" rx="40" ry="14" />
+  </g>
+  <g fill="#ffffff" opacity="0.82">
+    <ellipse cx="400" cy="148" rx="32" ry="22" />
+    <ellipse cx="368" cy="154" rx="28" ry="18" />
+    <ellipse cx="384" cy="158" rx="46" ry="16" />
+  </g>
+</svg>
